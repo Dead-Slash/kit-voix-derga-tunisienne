@@ -1,0 +1,145 @@
+================================================================================
+  RÉFÉRENCE DES API UTILISÉES — KIT VOIX DARJA TUNISIENNE (NuvaGest)
+================================================================================
+
+SECURITÉ :
+  Votre clé secrète n'est PAS écrite en clair dans ce fichier (pour éviter
+  toute fuite sur OneDrive ou si vous partagez ce dossier avec une autre IA).
+  Emplacement de votre clé sur ce PC :
+    Fichier  : C:\Users\slash\.env
+    Variable : GEMINI_API_KEY
+  Portail pour gérer ou créer une clé Google Gemini :
+    https://aistudio.google.com/apikey
+
+
+================================================================================
+1. API SYNTHÈSE VOCALE (TTS) — GOOGLE GEMINI 3.8 FLASH TTS
+================================================================================
+Service      : Google Generative Language API (v1beta — Interactions API)
+Méthode      : POST
+URL Endpoint : https://generativelanguage.googleapis.com/v1beta/interactions
+Modèle       : gemini-3.8-flash-tts
+Voix ID      : voice_0tungh3f255h  (Voix tunisienne personnalisée de Tunis)
+Voix secours : ar-001-commercial-3 (Voix arabe stock si changement de compte)
+Quota Tier 1 : 10 requêtes / minute maximum
+
+Headers HTTP :
+  x-goog-api-key : <VOTRE_GEMINI_API_KEY>
+  Content-Type   : application/json
+
+Corps JSON (Request Body) :
+{
+  "model": "gemini-3.8-flash-tts",
+  "input": [
+    {
+      "type": "user_input",
+      "content": [
+        {
+          "type": "text",
+          "text": "مَرْحْبَا بِيكْ فِي NuvaGest!",
+          "annotations": [
+            {
+              "type": "speech_metadata",
+              "style": "Calm, clear, unhurried software walkthrough narrator in authentic Tunis Derja. Pronounce \"NuvaGest\" cleanly in natural French."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "response_format": {
+    "type": "audio"
+  },
+  "generation_config": {
+    "speech_config": [
+      {
+        "voice": "voice_0tungh3f255h"
+      }
+    ]
+  }
+}
+
+Réponse JSON :
+  Contient un bloc {"type": "audio", "data": "<BASE64_WAV_PCM_24KHZ_MONO>"}.
+  Il suffit de décoder le champ "data" depuis base64 pour obtenir le fichier .wav.
+
+
+================================================================================
+2. API CRÉATION / DESIGN DE VOIX — GOOGLE GEMINI VOICES API
+================================================================================
+(À utiliser uniquement si vous changez de compte Google/Gemini et devez
+recréer un nouvel ID de voix tunisienne équivalent à voice_0tungh3f255h.)
+
+Méthode      : POST
+URL Endpoint : https://generativelanguage.googleapis.com/v1beta/voices
+
+Headers HTTP :
+  x-goog-api-key : <VOTRE_GEMINI_API_KEY>
+  Content-Type   : application/json
+
+Corps JSON (Request Body exact utilisé pour créer voice_0tungh3f255h) :
+{
+  "store": true,
+  "voice": {
+    "model": "gemini-3.8-flash-tts",
+    "type": "prompted",
+    "display_name": "Tunisian Commercial Narrator",
+    "gender": "male",
+    "language_code": "ar-001",
+    "prompted": {
+      "input": "A charismatic Tunisian male commercial voice actor in his 30s from Tunis, speaking authentic Tunisian Arabic dialect (Derja Tounsia) with natural crisp French business loanwords, warm baritone timbre, and upbeat broadcast clarity."
+    }
+  }
+}
+
+Réponse JSON :
+  Retourne "id" (ex: "voice_0tungh3f255h") et "sample_audio.data" (aperçu WAV).
+
+
+================================================================================
+3. EXEMPLE CURL DIRECT (PowerShell / Windows)
+================================================================================
+  $key = (Get-Content "$env:USERPROFILE\.env" | Where-Object { $_ -match '^GEMINI_API_KEY=' }) -replace '^GEMINI_API_KEY=',''
+
+  $body = @{
+    model = "gemini-3.8-flash-tts"
+    input = @(@{
+      type = "user_input"
+      content = @(@{
+        type = "text"
+        text = "مَرْحْبَا بِيكْ فِي NuvaGest!"
+        annotations = @(@{
+          type = "speech_metadata"
+          style = "Calm, clear, unhurried narrator in authentic Tunis Derja."
+        })
+      })
+    })
+    response_format = @{ type = "audio" }
+    generation_config = @{ speech_config = @(@{ voice = "voice_0tungh3f255h" }) }
+  } | ConvertTo-Json -Depth 10
+
+  $resp = Invoke-RestMethod -Method Post `
+    -Uri "https://generativelanguage.googleapis.com/v1beta/interactions" `
+    -Headers @{ "x-goog-api-key" = $key; "Content-Type" = "application/json" } `
+    -Body $body
+
+
+================================================================================
+4. RÉFÉRENCE PROJET MONTAGE VIDÉO (invideo)
+================================================================================
+Projet invideo :
+  https://invideo.io/@hassene-282255/nuvagest-publicite-youtube-facebook-ads
+
+Timelines d'édition :
+  - Publicité YouTube 16:9 (103,5 s)     : .../tree/main/seq-1.1
+  - Publicité Facebook Reels 9:16 (103s) : .../tree/main/seq-2.1
+  - Démo Complète Chapitrée 16:9 (3m55s) : .../tree/main/seq-21.1
+
+Dernier export Démo Complète 1080p :
+  https://invideo.io/@hassene-282255/nuvagest-publicite-youtube-facebook-ads/notebook/seq-23.1
+
+Réglages Mixage Audio appliqués dans invideo :
+  - Voix off     : +2.4 dB | voice_eq (reduce_rumble: 55, clarity: 32, warmth: 10)
+  - Musique      : -5.0 dB | auto-ducking -11.5 dB sous la voix (attack 7f, release 14f)
+  - Export final : 1920x1080, 30 fps, encode_quality: "best", target_lufs: -14
+================================================================================

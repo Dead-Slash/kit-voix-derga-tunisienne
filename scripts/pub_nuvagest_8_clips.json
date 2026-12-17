@@ -1,0 +1,47 @@
+{
+  "project": "NuvaGest — Publicité YouTube 16:9 & Facebook Reels 9:16 (103,5 s)",
+  "voice": "voice_0tungh3f255h",
+  "model": "gemini-3.8-flash-tts",
+  "segments": [
+    {
+      "name": "pub_01_hook.wav",
+      "style": "Warm, relatable, empathetic questioning commercial hook in authentic Tunis Derja.",
+      "text": "فَدِّيتْ مَالفَاتُورَاتْ وِالوْرَاقْ، وِالـ gestion مْتَاعْ الـ société اللِّي تْضَيَّعْلِكْ وَقْتِكْ كُلْ يُومْ؟"
+    },
+    {
+      "name": "pub_02_reveal.wav",
+      "style": "Bright, upbeat, confident solution reveal in authentic Tunis Derja.",
+      "text": "اليُومْ، NuvaGest تْجِيبْلِكْ الحَلْ الشَّامِلْ! أَبْلِيكَاسْيُونْ تُونْسِيَّة مِيَّة فِالمِيَّة، بِالعَرْبِي وْبِالفْرُونْسِي وْبِالـ Mode Sombre، تْلِمِّلِّكْ خِدْمْتِكْ الكُلْ فِي Tableau de bord وَاحِدْ وْوَاضِحْ."
+    },
+    {
+      "name": "pub_03_pos_promo.wav",
+      "style": "Clear, upbeat retail commercial delivery in authentic Tunis Derja. Pronounce \"la caisse\" clearly in natural French (/la kɛs/).",
+      "text": "فِي la caisse POS، سُرْعَة خَيَالِيَّة: تِسْكَانِي بِالبَارْكُودْ، وْتْخَلَّصْ كَاشْ وَلَّا بِالكَارْطَة، وْتَطْبَعْ التِّيكِي فِي ثْلَاثَة ثَوَانِي، حَتَّى بْلَاشْ أَنْتَرْنَاتْ! وِالبْرُومُوسْيُونَاتْ كِيفْ ثْلَاثَة زَايِدْ وَاحِدْ، وْنِقَاطْ الـ Fidélité مْتَاعْ الـ clients يِتْحَسْبُوا أُوتُومَاتِيكْ فِي la caisse."
+    },
+    {
+      "name": "pub_04_stock_warehouses.wav",
+      "style": "Clear, steady, reassuring business delivery in authentic Tunis Derja.",
+      "text": "عَنْدِكْ بَرْشَا مَخَازِنْ وْدِيبُوَاتْ؟ تْتَبَّعْ الـ Stock فِي كُلْ دِيبُو، وْتَعْمَلْ الـ Transferts وِالـ Inventaire، وْحْسَابْ المِتْرْ مُكَعَّبْ لِلْخَشَبْ، مَعَ تَنْبِيهَاتْ أُوتُومَاتِيكْ قْبَلْ مَا تُوفَا السَّلْعَة."
+    },
+    {
+      "name": "pub_05_ai_scan_assistant.wav",
+      "style": "Impressed, lively, modern tech excitement in authentic Tunis Derja. Pronounce \"les fournisseurs\" and \"en retard\" (/ɑ̃ ʁə.taʁ/) very clearly in natural French.",
+      "text": "فَاتُورَاتْ les fournisseurs؟ تْصَوَّرْهَا بِالتَّالِيفُونْ، وِالذَّكَاءُ الإِصْطِنَاعِي يَقْرَاهَا وْيِدَخَّلْهَا لِلـ Stock وَحْدُو! وْمْعَاهْ Assistant IA تَسْأَلُو عَلَى مَبِيعَاتِكْ، الكْلِيُونَاتْ اللِّي en retard، وَلَّا الـ Stock اللِّي مَا تْحَرَّكْشْ، يْجَاوْبِكْ فِي ثَانِيَة."
+    },
+    {
+      "name": "pub_06_bank_treasury_tej.wav",
+      "style": "Trustworthy, crisp, authoritative financial delivery in authentic Tunis Derja. Pronounce \"les chèques\" and \"Tège\" (/tɛʒ/) in crisp natural French, and pronounce \"الكَمْبِيَالَاتْ\" in authentic Tunis Derja as \"el-kémbyélét\".",
+      "text": "تْتَبَّعْ les chèques وِالكَمْبِيَالَاتْ، وْتْجِيبْ الـ Relevé البَنْكِي يِعْمَلْ الـ rapprochement أُوتُومَاتِيكْ، وْتْشُوفْ تَوَقُّعَاتْ الخَزِينَة مْتَاعْ تِسْعِينْ يُومْ، وْتْخَرَّجْ مِلَفَّاتْ Tège، وْتْحَضَّرْ الفَاتُورَة الإِلِكْتْرُونِيَّة فِي كْلِيكْ وَحْدَة."
+    },
+    {
+      "name": "pub_07_portal_whatsapp_team.wav",
+      "style": "Warm, modern, customer-focused commercial energy in authentic Tunis Derja.",
+      "text": "تَبْعَثْ الـ Devis وِالفَاتُورَاتْ المْصَحَّحَة عَلَى الوَاتْسَابْ وِالإِيمَايْلْ مَعَ relances أُوتُومَاتِيكْ، وْكُلْ كْلِيُونْ عَنْدُو Portail خَاصْ بِيهْ يْشُوفْ فِيهْ حْسَابُو وْيِقْبَلْ الـ Devis en ligne، وْمْعَاهَا Chat وْ Tickets لِلـ Équipe مْتَاعِكْ الكُلْ."
+    },
+    {
+      "name": "pub_08_cta.wav",
+      "style": "Strong, warm, inspiring, memorable closing commercial call-to-action in authentic Tunisian Derja.",
+      "text": "NuvaGest… خِدْمْتِكْ مْنَظَّمَة، وْمَرَابْحِكْ بَايْنَة، عَلَى الـ Web، الـ PC، وِالتَّالِيفُونْ. تْوَاصِلْ مْعَانَا اليُومْ وْطَوَّرْ مَشْرُوعِكْ!"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "kit_name": "NuvaGest Tunisian Derja Voice & Pronunciation Kit",
+  "version": "2.0",
+  "language": {
+    "dialect": "Tunisian Arabic (الدارجة التونسية - Tunis accent)",
+    "code_switching": "Natural Tunisian business French loanwords kept in Latin script",
+    "tashkil_required": true
+  },
+  "tts_api": {
+    "provider": "Google Gemini API",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "voices_endpoint": "https://generativelanguage.googleapis.com/v1beta/voices",
+    "model": "gemini-3.8-flash-tts",
+    "auth_header": "x-goog-api-key",
+    "api_key_env_var": "GEMINI_API_KEY",
+    "default_env_file": "C:\\Users\\slash\\.env",
+    "rate_limit_rpm_tier1": 10,
+    "recommended_batch_size": 5,
+    "batch_cooldown_seconds": 65
+  },
+  "voice": {
+    "custom_voice_id": "voice_0tungh3f255h",
+    "fallback_stock_voice_id": "ar-001-commercial-3",
+    "voice_design_payload": {
+      "store": true,
+      "voice": {
+        "model": "gemini-3.8-flash-tts",
+        "type": "prompted",
+        "display_name": "Tunisian Commercial Narrator",
+        "gender": "male",
+        "language_code": "ar-001",
+        "prompted": {
+          "input": "A charismatic Tunisian male commercial voice actor in his 30s from Tunis, speaking authentic Tunisian Arabic dialect (Derja Tounsia) with natural crisp French business loanwords, warm baritone timbre, and upbeat broadcast clarity."
+        }
+      }
+    }
+  },
+  "style_presets": {
+    "intro_keynote": "Warm, welcoming, polished SaaS keynote host in authentic Tunis Derja. Moderate, confident, unhurried pace.",
+    "walkthrough_calm": "Calm, clear, unhurried, relaxed moderate-paced software walkthrough narrator in authentic Tunis Derja — steady natural demo pace, never fast or rushed, with clear natural breathing between clauses.",
+    "finance_authoritative": "Trustworthy, authoritative, crystal-clear finance walkthrough narrator in authentic Tunis Derja. Steady, reassuring pace.",
+    "commercial_upbeat": "Bright, upbeat, warm, confident commercial narrator in authentic Tunis Derja with broadcast clarity.",
+    "outro_keynote": "Calm, confident, prestigious Apple-keynote closing voice in authentic Tunis Derja. Crisp pause before the final brand slogan."
+  },
+  "phonetic_rules": [
+    {
+      "term": "la caisse POS",
+      "avoid": ["كاس الـ POS", "في الكاس", "لِـ la caisse (preposition merges into el-kess)"],
+      "use": "لِقِسِمْ la caisse POS / تَبْقَى la caisse تِخْدِمْ / فِي la caisse",
+      "style_hint": "Pronounce \"la caisse\" clearly with BOTH French words (/la kɛs/, open French è like in \"laisse\", never \"kess\" or \"el-kess\") and pronounce \"POS\" cleanly in French."
+    },
+    {
+      "term": "les fournisseurs / fournisseur",
+      "avoid": ["الفورنيسورات", "الفورنيسور"],
+      "use": "les fournisseurs / الـ fournisseur",
+      "style_hint": "Pronounce \"les fournisseurs\" and \"fournisseur\" cleanly in natural French."
+    },
+    {
+      "term": "les chèques & el-kémbyélét",
+      "avoid": ["الشيكات", "les traites", "الكُمْبِيَالَاتْ (damma gives kombyalat)"],
+      "use": "les chèques وِالكَمْبِيَالَاتْ",
+      "style_hint": "Pronounce \"les chèques\" cleanly in French, and pronounce \"الكَمْبِيَالَاتْ\" in authentic Tunis Derja as \"el-kémbyélét\" (front vowel kém, NOT kom)."
+    },
+    {
+      "term": "en retard",
+      "avoid": ["en retard without explicit phonetic style hint"],
+      "use": "الكْلِيُونَاتْ اللِّي en retard",
+      "style_hint": "Pronounce \"en retard\" (/ɑ̃ ʁə.taʁ/) very clearly in natural French, articulating both syllables cleanly."
+    },
+    {
+      "term": "TEJ (plateforme Ministère des Finances)",
+      "avoid": ["TEJ (spelled out letter by letter)", "مِلَفَّاتْ Tège directly after Arabic without French context"],
+      "use": "les fichiers XML Tège",
+      "style_hint": "Pronounce \"les fichiers XML Tège\" cleanly in natural French, with \"Tège\" as one French syllable /tɛʒ/ rhyming with \"neige\"."
+    },
+    {
+      "term": "messagerie interne & tickets",
+      "avoid": ["chat (pronounced like French cat)", "شات"],
+      "use": "messagerie interne وْ les tickets",
+      "style_hint": "Pronounce \"messagerie interne\" and \"les tickets\" cleanly in natural French."
+    },
+    {
+      "term": "devis / WhatsApp / email / portail client",
+      "avoid": ["الواتساب والإيمايل"],
+      "use": "les devis / WhatsApp وِالـ email / un portail client / الـ devis en ligne",
+      "style_hint": "Pronounce \"les devis\", \"WhatsApp\", \"email\", \"relances\", \"un portail client\", \"PDF\", and \"devis en ligne\" cleanly in natural French."
+    },
+    {
+      "term": "Authentic Derja vocabulary",
+      "avoid": ["فواتير", "جابتلك", "لتتبع", "كثير من"],
+      "use": "فَاتُورَاتْ / تْجِيبْلِكْ / بَاشْ تْتَبَّعْ / بَرْشَا / وِإنْتِي مِرْتَاحْ",
+      "style_hint": "Keep authentic Tunis Derja pronunciation and natural conversational cadence."
+    }
+  ],
+  "audio_mix_mastering": {
+    "voiceover_gain_db": 2.4,
+    "voiceover_fade_in_frames_30fps": 2,
+    "voiceover_fade_out_frames_30fps": 3,
+    "voice_eq": {
+      "reduce_rumble": 55,
+      "clarity": 32,
+      "warmth": 10
+    },
+    "music_base_gain_db": -5.0,
+    "music_ducking": {
+      "depth_db": -11.5,
+      "attack_frames_30fps": 7,
+      "release_frames_30fps": 14
+    },
+    "export_target_lufs": -14
+  }
+}

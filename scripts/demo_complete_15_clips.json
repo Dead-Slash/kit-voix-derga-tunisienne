@@ -1,0 +1,97 @@
+{
+  "project": "NuvaGest — Démo Complète Chapitrée 16:9 (3 min 55 s)",
+  "voice": "voice_0tungh3f255h",
+  "model": "gemini-3.8-flash-tts",
+  "segments": [
+    {
+      "name": "dm_00_intro.wav",
+      "chapter": "00 · Intro",
+      "style": "Warm, welcoming, polished SaaS keynote host in authentic Tunis Derja. Pronounce \"NuvaGest\" and \"Stock\" in crisp natural French.",
+      "text": "مَرْحْبَا بِيكْ فِي تَقْدِيمْ NuvaGest الكَامِلْ! اليُومْ بَاشْ نِكْتَشْفُوا مْعَ بَعْضْنَا كِيفَاشْ أَبْلِيكَاسْيُونْ تُونْسِيَّة مِيَّة فِالمِيَّة تْلِمِّلِّكْ تَسْيِيرْ شَرْكْتِكْ الكُلْ، مَالبِيعْ وِالـ Stock حَتَّى لِلْخَزِينَة وِالجِبَايَة التُّونْسِيَّة، فِي نِظَامْ وَاحِدْ وْسَاهِلْ."
+    },
+    {
+      "name": "dm_01a_dash_kpis.wav",
+      "chapter": "01 · Tableau de bord",
+      "style": "Clear, engaging, confident software walkthrough narrator in Tunis Derja. Pronounce \"Tableau de bord\" and \"NuvaGest\" in crisp natural French.",
+      "text": "نِبْدَاوْ بِالـ Tableau de bord. أَوَّلْ مَا تْحِلْ NuvaGest، تَلْقَى قُدَّامِكْ خُلَاصَة شَرْكْتِكْ فِي نَظْرَة وَحْدَة: رَقْمْ المَعَامَلَاتْ، الفَاتُورَاتْ اللِّي مَا زَالُوا مَا تْخَلَّصُوشْ، مَصَارِيفِكْ، وْمُقَارَنَة المَدَاخِيلْ وِالمَصَارِيفْ عَلَى سِتَّة شْهُورْ. وْعَلَى اليْمِينْ، قَائْمَة التَّنْبِيهَاتْ اليَوْمِيَّة تْقُلِّكْ شْنُوَّة لَازِمْ تَعْمَلْ اليُومْ."
+    },
+    {
+      "name": "dm_01b_dash_ar_dark.wav",
+      "chapter": "01 · AR / FR & Mode Sombre",
+      "style": "Smooth, modern, appreciative product tour tone in Tunis Derja. Pronounce \"Mode Clair\" and \"Mode Sombre\" in crisp natural French.",
+      "text": "وِالحَاجَة البَاهْيَة: بِكْلِيكْ وَحْدَة تْبَدَّلْ الوَاجِهَة بِالعَرْبِي وَلَّا بِالفْرُونْسِي، وْتْخْتَارْ الـ Mode Clair وَلَّا الـ Mode Sombre المُرِيحْ لِلْعَيْنْ، حَسَبْ ذَوْقِكْ وْوَقْتْ خِدْمْتِكْ."
+    },
+    {
+      "name": "dm_02a_pos_live_v3.wav",
+      "chapter": "02 · Caisse POS (rythme posé validé)",
+      "style": "Calm, clear, unhurried, relaxed moderate-paced software walkthrough narrator in authentic Tunis Derja — steady natural demo pace, never rushed. Pronounce \"la caisse\" clearly with BOTH French words (/la kɛs/, open French è like in \"laisse\", never \"kess\" or \"el-kess\") and pronounce \"POS\" cleanly in French.",
+      "text": "نِتْعَدَّاوْ لِقِسِمْ la caisse POS. تِسْكَانِي السَّلْعَة بِالبَارْكُودْ، تْخَلَّصْ الكْلِيُونْ كَاشْ، بِالكَارْطَة، وَلَّا خَلَاصْ مِيكْسْتْ، وْتَطْبَعْ التِّيكِي فِي ثْلَاثَة ثَوَانِي. <short pause> وْحَتَّى لَوْ تْقَصِّتْ الأَنْتَرْنَاتْ، تَبْقَى la caisse تِخْدِمْ عَادِي، وْتْبَعَثْ البِيعَاتْ وَحْدْهَا كِي تَرْجَعْ الكُونِيكْسْيُونْ."
+    },
+    {
+      "name": "dm_02b_promos_loyalty.wav",
+      "chapter": "02 · Promotions & Fidélité",
+      "style": "Upbeat, clear commercial demo tone in Tunis Derja. Pronounce \"clients Pro\", \"Fidélité\", and \"la caisse\" (/la kɛs/) cleanly in natural French.",
+      "text": "وْفِي نَفْسْ الوَقْتْ، تْبَرْمِجْ البْرُومُوسْيُونَاتْ مْتَاعِكْ كِيفْ ثْلَاثَة زَايِدْ وَاحِدْ، تَخْفِيضَاتْ بِالمِيَّة، وَلَّا أَسْوَامْ خَاصَّة لِلـ clients Pro. مَعَ نِظَامْ نِقَاطْ الـ Fidélité، كُلْ شَيْ يِتْحَسَّبْ أُوتُومَاتِيكْ فِي la caisse بْلَا حَتَّى غَلْطَة."
+    },
+    {
+      "name": "dm_03a_warehouses_transfers.wav",
+      "chapter": "03 · Multi-Dépôts & Transferts",
+      "style": "Clear, structured, reassuring demo narrator in Tunis Derja. Pronounce \"Stock\", \"NuvaGest\", and \"Transferts\" cleanly in natural French.",
+      "text": "فِي مَجَالْ الـ Stock، إِذَا عَنْدِكْ بَرْشَا مَخَازِنْ وْدِيبُوَاتْ كِيفْ تُونِسْ، صْفَاقِسْ وْسُوسَة، NuvaGest تْعْطِيكْ قَدَّاشْ عَنْدِكْ فِي كُلْ دِيبُو بِالتَّفْصِيلْ. تَعْمَلْ الـ Transferts بَيْنْ المَخَازِنْ، وْتْتَبَّعْ كُلْ حَرَكَة دُخُولْ وْخُرُوجْ بِالتَّارِيخْ وِالمَسْؤُولْ."
+    },
+    {
+      "name": "dm_03b_timber_inventory.wav",
+      "chapter": "03 · Cubage Bois m³ & Inventaire",
+      "style": "Steady, expert, clear business walkthrough tone in Tunis Derja. Pronounce \"Inventaire\" cleanly in natural French.",
+      "text": "وْلِتُجَّارْ مَوَادْ البِنَاءْ وْدِيبُوَاتْ الخَشَبْ، فَمَّة حْسَابْ المِتْرْ مُكَعَّبْ جَاهِزْ وْتَنْبِيهَاتْ أُوتُومَاتِيكْ قْبَلْ مَا تُوفَا السَّلْعَة. وْزِيدْ، تَعْمَلْ الـ Inventaire الدَّوْرِي مْتَاعِكْ وْتْصَادِقْ عَلِيهْ بْطَرِيقَة مْنَظَّمَة وْبْلَا وَرْقَة وْسْتِيلُو."
+    },
+    {
+      "name": "dm_04a_ai_scan.wav",
+      "chapter": "04 · Scan IA Factures",
+      "style": "Impressed, modern, lively tech demo narrator in Tunis Derja. Pronounce \"NuvaGest\", \"les fournisseurs\", \"fournisseur\", \"PDF\", and \"Stock\" cleanly in natural French.",
+      "text": "الذَّكَاءُ الإِصْطِنَاعِي فِي NuvaGest يْرَبَّحِكْ سَاعَاتْ كُلْ جُمْعَة! فَاتُورَاتْ les fournisseurs مَا عَادِشْ تْدَخَّلْهُمْ بِاليَدْ: تْصَوَّرْ الفَاتُورَة بِالتَّالِيفُونْ وَلَّا تْعَدِّيهَا PDF، وِالذَّكَاءُ الإِصْطِنَاعِي يَقْرَا إِسِمْ الـ fournisseur، الأَسْوَامْ وِالكَمِّيَّاتْ، وْيِدَخَّلْ السَّلْعَة لِلـ Stock أُوتُومَاتِيكْ."
+    },
+    {
+      "name": "dm_04b_assistant_ia.wav",
+      "chapter": "04 · Assistant IA",
+      "style": "Smart, crisp, modern tech presenter in Tunis Derja. Pronounce \"Assistant IA\" and \"en retard\" (/ɑ̃ ʁə.taʁ/) very clearly in natural French.",
+      "text": "وْمْعَاهْ Assistant IA مَوْجُودْ دَاخِلْ الأَبْلِيكَاسْيُونْ: تَسْأَلُو عَادِي عَلَى مَبِيعَاتِكْ الشَّهْرْ هَاذَا، الكْلِيُونَاتْ اللِّي en retard، وَلَّا السَّلْعَة اللِّي مَا تْحَرَّكِتْشْ، يْحَلِّلْ أَرْقَامْ شَرْكْتِكْ الحَقِيقِيَّة وْيْجَاوْبِكْ فِي ثَانِيَة."
+    },
+    {
+      "name": "dm_05a_treasury_bank.wav",
+      "chapter": "05 · Chèques, Kémbyélét & Banque",
+      "style": "Trustworthy, authoritative, crystal-clear finance walkthrough in Tunis Derja. Pronounce \"les chèques\", \"les fournisseurs\", \"Relevé\", and \"rapprochement\" cleanly in French, and pronounce \"الكَمْبِيَالَاتْ\" in authentic Tunis Derja as \"el-kémbyélét\" (front vowel kém, NOT kom).",
+      "text": "فِي قِسِمْ الخَزِينَة، تْتَبَّعْ كُلْ les chèques وِالكَمْبِيَالَاتْ مْتَاعْ الكْلِيُونَاتْ وْ les fournisseurs، مَعَ تَنْبِيهَاتْ قْبَلْ تَارِيخْ الإِسْتِحْقَاقْ. وْتْهَبَّطْ الـ Relevé البَنْكِي مْتَاعِكْ مَالبَنْكَة، يِعْمَلْ الـ rapprochement أُوتُومَاتِيكْ مْعَ فَاتُورَاتِكْ فِي كْلِيكْ وَحْدَة."
+    },
+    {
+      "name": "dm_05b_forecast_90d.wav",
+      "chapter": "05 · Prévisionnel Trésorerie 90 jours",
+      "style": "Calm, confident, reassuring strategic finance presenter in authentic Tunis Derja. Pronounce \"NuvaGest\" cleanly in natural French.",
+      "text": "وْبَاشْ دِيمَا تْكُونْ عَارِفْ وِينْ مَاشِي، NuvaGest تْعْطِيكْ مُنْحَنَى تَوَقُّعَاتْ الخَزِينَة عَلَى تِسْعِينْ يُومْ، يِحْسِبْ الفْلُوسْ اللِّي بَاشْ تِدْخِلْ وِاللِّي بَاشْ تِخْرِجْ، بَاشْ تَاخُو قَرَارَاتْ مَالِيَّة وِإنْتِي مِرْتَاحْ."
+    },
+    {
+      "name": "dm_06_reports_tej.wav",
+      "chapter": "06 · Fiscalité & Export XML TEJ",
+      "style": "Authoritative, clear, reassuring compliance presenter in authentic Tunis Derja. Pronounce \"Stock\", \"TVA\", \"les fichiers XML Tège\" (with \"Tège\" as one French syllable /tɛʒ/ rhyming with neige) cleanly in natural French.",
+      "text": "وْمِنْ نَاحْيَة الجِبَايَة التُّونْسِيَّة، كُلْ شَيْ مْحَضَّرْ: تَقَارِيرْ المَرَابِحْ، قِيمَة الـ Stock، الـ TVA بِكُلْ نِسَبْهَا، وِالإِقْتِطَاعْ مَالمَوْرِدْ. بِكْلِيكْ وَحْدَة تْخَرَّجْ les fichiers XML Tège جَاهْزِينْ لِوِزَارَة المَالِيَّة، وْتْحَضَّرْ الفَاتُورَة الإِلِكْتْرُونِيَّة بْلَا تَعْقِيدْ."
+    },
+    {
+      "name": "dm_07a_invoices_whatsapp_portal.wav",
+      "chapter": "07 · WhatsApp, Relances & Portail Client",
+      "style": "Warm, modern, customer-focused walkthrough narrator in authentic Tunis Derja. Pronounce \"les devis\", \"WhatsApp\", \"email\", \"relances\", \"un portail client\", \"PDF\", and \"devis en ligne\" cleanly in natural French.",
+      "text": "فِي العَلَاقَة مْعَ الكْلِيُونَاتْ، تَبْعَثْ les devis وِالفَاتُورَاتْ المْصَحَّحَة عَلَى WhatsApp وِالـ email مَعَ relances أُوتُومَاتِيكْ. وْكُلْ كْلِيُونْ عَنْدُو un portail client خَاصْ بِيهْ يْشُوفْ فِيهْ حْسَابُو، يْحَمِّلْ الـ PDF، وْيِقْبَلْ الـ devis en ligne فِي كْلِيكْ وَحْدَة."
+    },
+    {
+      "name": "dm_07b_team_tickets.wav",
+      "chapter": "07 · Équipe, Messagerie & Tickets",
+      "style": "Organized, upbeat team-collaboration presenter in authentic Tunis Derja. Pronounce \"équipe\", \"messagerie interne\", and \"les tickets\" cleanly in natural French.",
+      "text": "وْلِتَنْظِيمْ الـ équipe مْتَاعِكْ، كُلْ عَوْنْ عَنْدُو صَلَاحِيَّاتُو الخَاصَّة، مَعَ messagerie interne وْ les tickets بَاشْ تْتَبَّعْ كُلْ مَهَمَّة حَتَّى تِتْحَلْ."
+    },
+    {
+      "name": "dm_08_outro_sober.wav",
+      "chapter": "08 · Fin sobre (Logo & Slogan)",
+      "style": "Calm, confident, prestigious Apple-keynote closing voice in authentic Tunis Derja. Crisp pause before the final brand slogan. Pronounce \"NuvaGest\", \"Web\", and \"PC\" cleanly in natural French.",
+      "text": "NuvaGest… كُلْ مَا تِحْتَاجُو شَرْكْتِكْ فِي نِظَامْ وَاحِدْ، عَلَى الـ Web، الـ PC، وِالتَّالِيفُونْ. <short pause> NuvaGest… التَّسْيِيرْ، بِبَسَاطَة."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+================================================================================
+  MODE D'EMPLOI — KIT VOIX DARJA TUNISIENNE (NuvaGest)
+================================================================================
+
+Ce kit vous permet de générer des voix off en pure Darja Tunisienne
+(الدارجة التونسية) avec exactement la même voix et la même prononciation
+sans faute que les vidéos NuvaGest — soit tout seul depuis Windows,
+soit en confiant ce dossier à une autre IA (Claude, ChatGPT, Gemini, etc.).
+
+
+--------------------------------------------------------------------------------
+1. PRÉREQUIS (une seule fois)
+--------------------------------------------------------------------------------
+- Node.js 18 ou plus récent (déjà installé sur votre PC).
+  Pour vérifier dans PowerShell :
+    node -v
+
+- Votre clé Gemini API :
+  Les scripts la chargent automatiquement depuis :
+    C:\Users\slash\.env   (ligne : GEMINI_API_KEY=...)
+  Aucune installation `npm install` n'est nécessaire (0 dépendance externe).
+
+
+--------------------------------------------------------------------------------
+2. OUVRIR LE DOSSIER DANS POWERSHELL
+--------------------------------------------------------------------------------
+Ouvrez PowerShell et allez dans le dossier du kit :
+
+  cd "C:\Users\slash\OneDrive\Desktop\NuvaGest_Voix_Derja_Tounsia_Kit"
+
+
+--------------------------------------------------------------------------------
+3. COMMANDES PRÊTES À L'EMPLOI
+--------------------------------------------------------------------------------
+
+A) GÉNÉRER UN SEUL AUDIO RAPIDE (ligne de commande)
+--------------------------------------------------
+  node generate_derja_tts.mjs --text "مَرْحْبَا بِيكْ فِي NuvaGest، تَسْيِيرْ شَرْكْتِكْ بِبَسَاطَة." --out "mon_test.wav" --preset walkthrough_calm
+
+Presets de ton/rythme disponibles (--preset) :
+  - walkthrough_calm      : posé, clair, naturel (IDÉAL pour démos produits)
+  - intro_keynote         : accueillant et professionnel (ouverture)
+  - finance_authoritative : sérieux et rassurant (trésorerie, banque, TEJ)
+  - commercial_upbeat     : dynamique et chaleureux (publicités)
+  - outro_keynote         : calme et prestigieux (conclusion / slogan)
+
+Pour imposer une consigne de style personnalisée (--style) :
+  node generate_derja_tts.mjs --text "فِي لِقِسِمْ la caisse POS، تْخَلَّصْ فِي ثْلَاثَة ثَوَانِي." --out "pos.wav" --style "Calm, clear, unhurried walkthrough in Tunis Derja. Pronounce \"la caisse\" (/la kɛs/) and \"POS\" cleanly in French."
+
+
+B) GÉNÉRER TOUTE UNE VIDÉO EN LOT (fichier JSON)
+------------------------------------------------
+Pour régénérer les 15 clips de la démo complète (avec pause auto anti-quota) :
+  node generate_derja_tts.mjs --batch ".\scripts\demo_complete_15_clips.json" --outdir ".\sortie_demo"
+
+Pour régénérer les 8 clips de la publicité :
+  node generate_derja_tts.mjs --batch ".\scripts\pub_nuvagest_8_clips.json" --outdir ".\sortie_pub"
+
+Astuce : pour créer votre propre nouvelle vidéo, dupliquez un des fichiers JSON
+dans ".\scripts\", modifiez les textes en gardant les règles de prononciation,
+puis lancez :
+  node generate_derja_tts.mjs --batch ".\scripts\mon_nouveau_script.json" --outdir ".\ma_sortie"
+
+
+C) RECRÉER LA VOIX SUR UN AUTRE COMPTE GEMINI
+---------------------------------------------
+L'ID vocal "voice_0tungh3f255h" est lié à votre compte Gemini API actuel.
+Si vous changez un jour de compte/clé API, lancez :
+  node create_tunisian_voice.mjs
+
+Le script affichera un nouvel ID (ex: voice_xxxxxxxxxxxx) et créera un fichier
+d'écoute "nouvelle_voix_apercu.wav". Remplacez alors "custom_voice_id" dans
+"voice_config.json" par ce nouvel ID.
+
+
+--------------------------------------------------------------------------------
+4. UTILISER CE KIT AVEC UNE AUTRE IA (Claude, ChatGPT, Gemini, Cursor...)
+--------------------------------------------------------------------------------
+Envoyez simplement ces 3 fichiers à l'IA :
+  1. README_ET_GUIDE_POUR_IA.md
+  2. voice_config.json
+  3. API.txt
+
+Puis copiez-collez ce prompt à l'IA :
+  « Utilise exactement la configuration voix et les règles phonétiques de
+    README_ET_GUIDE_POUR_IA.md, voice_config.json et API.txt (modèle
+    gemini-3.8-flash-tts, voix voice_0tungh3f255h, pure الدارجة التونسية
+    vocalisée avec les termes techniques français validés). Écris le script
+    JSON et génère les fichiers WAV via generate_derja_tts.mjs. »
+
+IMPORTANT : ne partagez jamais votre clé secrète GEMINI_API_KEY dans un chat
+public ; laissez toujours les scripts la lire localement depuis votre `.env`.
+
+
+--------------------------------------------------------------------------------
+5. RÈGLES CLÉS POUR ÉVITER TOUTE FAUTE DE PRONONCIATION
+--------------------------------------------------------------------------------
+- Toujours écrire l'arabe tunisien avec les voyelles (التشكيل).
+- Ne JAMAIS écrire "Fast" dans --style pour une démo (sinon la voix accélère).
+- Utiliser "<short pause>" entre deux phrases importantes pour respirer.
+- Termes validés à écrire EXACTEMENT ainsi :
+    * Caisse POS       -> لِقِسِمْ la caisse POS  /  تَبْقَى la caisse تِخْدِمْ
+    * Fournisseurs     -> les fournisseurs  /  الـ fournisseur
+    * Chèques/Traites  -> les chèques وِالكَمْبِيَالَاتْ  (dire "el-kémbyélét" dans style)
+    * Clients en retard-> الكْلِيُونَاتْ اللِّي en retard  (préciser /ɑ̃ ʁə.taʁ/ dans style)
+    * Plateforme TEJ   -> les fichiers XML Tège  (préciser /tɛʒ/ rime avec "neige")
+    * Messagerie/Chat  -> messagerie interne وْ les tickets
+    * WhatsApp/Portail -> WhatsApp وِالـ email  /  un portail client  /  devis en ligne
+- Quota API Google Tier 1 : max 10 requêtes par minute.
+  Le script generate_derja_tts.mjs gère automatiquement les lots de 5 et
+  attend 65 secondes entre chaque lot (et réessaie automatiquement en cas de 429).
+================================================================================

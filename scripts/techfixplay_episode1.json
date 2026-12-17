@@ -1,0 +1,32 @@
+{
+  "project": "Tech Fix & Play — Dessin animé épisode 1 (Reels 9:16)",
+  "voice": "voice_0tungh3f255h",
+  "model": "gemini-3.8-flash-tts",
+  "segments": [
+    {
+      "name": "ep1_01_phone_panic.wav",
+      "style": "Panicked, funny, high-energy cartoon character voice in authentic Tunis Derja, slightly higher pitch, a bit out of breath. Pronounce \"l'écran\" cleanly in natural French.",
+      "text": "يَا وِيلِي، يَا وِيلِي! l'écran مْتَاعِي تْكَسَّرْ!"
+    },
+    {
+      "name": "ep1_02_fixy_calm.wav",
+      "style": "Friendly, confident, warm cartoon robot repairman in authentic Tunis Derja, playful and reassuring. Pronounce \"Fixy\" as /fiksi/.",
+      "text": "مَا تْخَافِشْ! أَنَا Fixy، تَوْ نْصَلْحُولِكْ فِي دْقِيقَة."
+    },
+    {
+      "name": "ep1_03_narrator_repair.wav",
+      "style": "Bright, upbeat, warm, confident commercial narrator in authentic Tunis Derja with broadcast clarity. Pronounce \"Tech Fix and Play\" in natural English, and \"les téléphones\" and \"les consoles\" cleanly in natural French.",
+      "text": "فِي Tech Fix and Play، نْصَلْحُو les téléphones وْ les consoles بْلَا تَعْقِيدْ."
+    },
+    {
+      "name": "ep1_04_phone_happy.wav",
+      "style": "Overjoyed, excited, funny cartoon character voice in authentic Tunis Derja, slightly higher pitch.",
+      "text": "وَاوْ! وَلِّيتْ جْدِيدْ!"
+    },
+    {
+      "name": "ep1_05_outro.wav",
+      "style": "Bright, warm, confident commercial closing voice in authentic Tunis Derja. Pronounce \"Tech Fix and Play\" in natural English, \"box Android\" and \"les récepteurs\" cleanly in natural French. Crisp short pause before the final call to action.",
+      "text": "Tech Fix and Play: تَصْلِيحْ، box Android وْ les récepteurs. <short pause> تْعَدَّى عْلِينَا!"
+    }
+  ]
+}

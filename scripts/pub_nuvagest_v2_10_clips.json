@@ -1,0 +1,57 @@
+{
+  "project": "NuvaGest — Pub v2 « Une journée au Dépôt El Amen » (YouTube 16:9 + Reels 9:16)",
+  "voice": "voice_0tungh3f255h",
+  "model": "gemini-3.8-flash-tts",
+  "segments": [
+    {
+      "name": "p01_hook.wav",
+      "style": "Warm, relatable, slightly weary storytelling commercial hook in authentic Tunis Derja, natural pace with small pauses. Pronounce \"la calculatrice\", \"le stock\" and \"les clients\" cleanly in natural French.",
+      "text": "الكُرَّاسْ، la calculatrice، وْ le stock بِالتَّخْمِينْ… <short pause> وْ les clients يِسْتَنَّاوْ قُدَّامْ الكُونْتْوَارْ. تْعْرِفْ هَالحِكَايَة؟"
+    },
+    {
+      "name": "p02_reveal.wav",
+      "style": "Bright, upbeat, confident solution reveal in authentic Tunis Derja. Pronounce \"NuvaGest\" cleanly in natural French, and \"le chiffre d'affaires\" and \"Tableau de bord\" cleanly in natural French.",
+      "text": "مَعَ NuvaGest، النْهَارْ يِبْدَا وِالرُّؤْيَة وَاضْحَة: le chiffre d'affaires، الفْلُوسْ اللِّي بَاقْيَة عَنْدْ الكْلِيُونَاتْ، وِاللِّي لَازِمْ تْخَلَّصْهَا، الكُلْ فِي Tableau de bord وَاحِدْ."
+    },
+    {
+      "name": "p03_caisse.wav",
+      "style": "Clear, upbeat, lively retail commercial delivery in authentic Tunis Derja. Pronounce \"la caisse\" clearly with BOTH French words (/la kɛs/, open French è like in \"laisse\"), and \"la douchette\", \"la promotion\", \"Fidélité\" and \"le ticket\" cleanly in natural French.",
+      "text": "فِي la caisse، تْسَكَانِي بِـ la douchette، la promotion تِتْطَبَّقْ وَحْدْهَا، وِالكْلِيُونْ يْلِمْ نِقَاطْ الـ Fidélité، وْ le ticket يُخْرُجْ فِي ثَانْيَة."
+    },
+    {
+      "name": "p04_bois.wav",
+      "style": "Impressed, lively, confident delivery in authentic Tunis Derja. Pronounce \"NuvaGest\", \"madrier\" and \"panneau\" cleanly in natural French.",
+      "text": "الخْشَبْ؟ تْبِيعُو بِالمِتْرْ المْكَعَّبْ، بِالمِتْرْ المْرَبَّعْ وَلَّا بِالمِتْرْ الطُّولِي، madrier وَلَّا panneau، وْ NuvaGest يِحْسِبْ وَحْدُو، بْلَا حَتَّى غَلْطَة."
+    },
+    {
+      "name": "p05_documents.wav",
+      "style": "Trustworthy, crisp, customer-focused commercial delivery in authentic Tunis Derja. Pronounce \"le devis\", \"facture\", \"le bon de livraison\", \"la TVA\" and \"le timbre\" cleanly in natural French.",
+      "text": "le devis يِتْحَوِّلْ facture فِي كْلِيكْ وَحْدَة، وْ le bon de livraison جَاهِزْ لِلْكَمْيُونْ، بِـ la TVA وْ le timbre، كِيمَا يِلْزِمْ."
+    },
+    {
+      "name": "p06_stock.wav",
+      "style": "Clear, steady, reassuring business delivery in authentic Tunis Derja. Pronounce \"NuvaGest\", \"le bon de commande\", \"les fournisseurs\" and \"dépôts\" cleanly in natural French.",
+      "text": "قْبَلْ مَا تُوفَا السِّلْعَة، NuvaGest يْنَبْهِكْ، وْتَبْعَثْ le bon de commande لِـ les fournisseurs، حَتَّى كَانْ عَنْدِكْ بَرْشَا dépôts."
+    },
+    {
+      "name": "p07_argent.wav",
+      "style": "Trustworthy, crisp, authoritative financial delivery in authentic Tunis Derja. Pronounce \"la trésorerie\" and \"les chèques\" in crisp natural French, and pronounce \"الكَمْبِيَالَاتْ\" in authentic Tunis Derja as \"el-kémbyélét\".",
+      "text": "تْتَبَّعْ la trésorerie، les chèques وِالكَمْبِيَالَاتْ، وْتْشُوفْ مِنْ تَوَّا قَدَّاشْ بَاشْ يِدْخِلْ وْقَدَّاشْ بَاشْ يُخْرُجْ، الجُمْعَة هَاذِي وِالشْهَرْ الجَايْ."
+    },
+    {
+      "name": "p08_ia.wav",
+      "style": "Impressed, lively, modern tech excitement in authentic Tunis Derja. Pronounce \"Assistant IA\" cleanly in natural French.",
+      "text": "وْعَنْدِكْ زَادَة Assistant IA: تِسْأَلْ، وْيْجَاوْبِكْ فِي ثَانْيَة: شْنُوَّة أَكْثِرْ حَاجَة تْبَاعِتْ هَالشْهَرْ؟"
+    },
+    {
+      "name": "p09_partout.wav",
+      "style": "Warm, modern, upbeat commercial energy in authentic Tunis Derja. Pronounce \"PC\", \"Android\", \"Windows\", \"internet\" and \"la caisse\" (/la kɛs/) cleanly in natural French.",
+      "text": "عَلَى الـ PC، الـ Android وَلَّا الـ Windows، بِالفْرَانْسِي وَلَّا بِالعَرْبِي، وْحَتَّى كِي يِقُصْ الـ internet، la caisse تْكَمِّلْ تِخْدِمْ."
+    },
+    {
+      "name": "p10_cta.wav",
+      "style": "Strong, warm, inspiring, memorable closing commercial call-to-action in authentic Tunisian Derja, with a confident smile in the voice. Pronounce \"NuvaGest\" cleanly in natural French.",
+      "text": "وْفِي آخِرْ النْهَارْ، تْسَكِّرْ وِإنْتِي مِرْتَاحْ. <short pause> NuvaGest… خِدْمْتِكْ مْنَظْمَة، وْمَرَابْحِكْ بَايْنَة. تْوَاصِلْ مْعَانَا اليُومْ!"
+    }
+  ]
+}
